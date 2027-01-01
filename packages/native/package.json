@@ -13,13 +13,13 @@
     "migrate": "tsx src/cli-migrate.ts"
   },
   "dependencies": {
-    "@clickhouse/client": "1.25.0",
+    "@clickhouse/client": "1.26.0",
     "@hostpog/analytics": "workspace:*",
     "@hostpog/contracts": "workspace:*",
     "@hostpog/db": "workspace:*",
     "drizzle-orm": "0.45.4"
   },
   "devDependencies": {
-    "tsx": "4.23.15"
+    "tsx": "4.23.16"
   }
 }
